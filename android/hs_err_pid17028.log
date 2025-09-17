@@ -167,7 +167,7 @@ symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Pr
 VM Arguments:
 jvm_args: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew 
 java_command: org.gradle.wrapper.GradleWrapperMain assembleRelease
-java_class_path (initial): D:\bSurvey\android\\gradle\wrapper\gradle-wrapper.jar
+java_class_path (initial): D:\GSurvey\android\\gradle\wrapper\gradle-wrapper.jar
 Launcher Type: SUN_STANDARD
 
 [Global flags]
@@ -199,7 +199,7 @@ Log output configuration:
 
 Environment Variables:
 JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.12.7-hotspot\
-CLASSPATH=D:\bSurvey\android\\gradle\wrapper\gradle-wrapper.jar
+CLASSPATH=D:\GSurvey\android\\gradle\wrapper\gradle-wrapper.jar
 PATH=C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Microsoft\jdk-17.0.12.7-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\ProgramData\chocolatey\bin;%LOCALAPPDATA%\Android\Sdk\platform-tools;C:\Program Files\Git\cmd;C:\Program Files\PuTTY\;C:\Program Files\nodejs\;C:\Users\ACER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\ACER\AppData\Local\Programs\Python\Python313\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\ACER\AppData\Local\Microsoft\WindowsApps;C:\Users\ACER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ACER\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\nodejs\;C:\Program Files (x86)\nodejs\;C:\Users\ACER\AppData\Roaming\npm;c:\Users\ACER\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand
 USERNAME=ACER
 LANG=en_US.UTF-8

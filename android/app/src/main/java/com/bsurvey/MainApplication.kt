@@ -1,4 +1,4 @@
-package com.bsurvey
+package com.GSurvey
 
 import android.app.Application
 import com.facebook.react.PackageList
